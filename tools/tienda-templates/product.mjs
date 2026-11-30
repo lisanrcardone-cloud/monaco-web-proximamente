@@ -1,4 +1,4 @@
-import { page, ahorroPack, hueco, huecoIn, txt, esc, isPending, isReal, ENVIO, eur, eurEs, productUrl, cardSub, CATS, SITE } from './lib.mjs';
+import { precioHtml, page, ahorroPack, hueco, huecoIn, txt, esc, isPending, isReal, ENVIO, eur, eurEs, productUrl, cardSub, CATS, SITE } from './lib.mjs';
 
 const sec = (id, title, inner, cls = '', hiddenMsg = '') => `${hiddenMsg ? `<!-- Oculta hasta ${hiddenMsg}: quitar "hidden" para mostrarla -->\n` : ''}<section class="pdp-sec ${cls}"${id ? ` id="${id}"` : ''}${hiddenMsg ? ' hidden' : ''}><div class="wrap">${title ? `<h2 class="sec-title"><span class="caps">${esc(title)}</span></h2>` : ''}${inner}</div></section>`;
 
@@ -85,12 +85,12 @@ export function product(p, productos, posts = []) {
     <p>${esc(p.descripcion)}</p>
     <ul class="benefits">${p.beneficios.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
     ${incluye.length || elige.length ? `<div class="incluye"><h2>Incluye</h2><ul>${incluye.map((x) => `<li><a href="${productUrl(x)}">${esc(x.nombre)}</a></li>`).join('')}${elige.map((g) => `<li class="incluye-elige">${esc(g.etiqueta)} a elegir</li>`).join('')}</ul></div>` : ''}
-    <div class="pdp-price" data-price-for="${p.id}"><span class="price-soon">Precio próximamente</span></div>
+    <div class="pdp-price" data-price-for="${p.id}">${precioHtml(p)}</div>
     ${ahorroPack(p, productos)}
     ${eligeHtml}
     <div class="buy">
       <div class="qty" role="group" aria-label="Cantidad"><button type="button" data-pdp-q="-1" aria-label="Menos">&minus;</button><output id="pdp-qty" aria-live="polite">1</output><button type="button" data-pdp-q="1" aria-label="Más">+</button></div>
-      <button type="button" class="btn" id="add-main" data-add="${p.id}" data-add-label="1" disabled>Precio próximamente</button>
+      <button type="button" class="btn" id="add-main" data-add="${p.id}" data-add-label="1" disabled>${p.precio != null ? 'Añadir al carrito' : 'Precio próximamente'}</button>
     </div>
     ${p.solo_recogida ? '<p class="pdp-pickup"><strong>Solo recogida en la barbería:</strong> es un aerosol y no se puede enviar por mensajería.</p>' : ''}
     <p>Preparamos tu pedido en 24-48 h. Envío gratis en pedidos de 45 € o más. Recogida gratis en la barbería.</p>
@@ -129,8 +129,8 @@ ${delBlog.length ? sec('del-blog', 'Del blog', `<ul class="blog-links">${delBlog
 ${sec('resenas', 'Reseñas', `<div class="reviews-box">${hueco('valoración media y resumen', '16/4')}${hueco('reseñas de clientes', '16/6')}</div>`, '', 'tener reseñas de clientes')}
 
 <div class="sticky-add" aria-label="Añadir al carrito">
-  <span class="s-name"><span class="s-nm">${txt(p.nombre)}</span><span class="s-price" data-price-for="${p.id}"></span></span>
-  <button type="button" class="btn" data-add="${p.id}" data-add-label="short" disabled>Precio próximamente</button>
+  <span class="s-name"><span class="s-nm">${txt(p.nombre)}</span><span class="s-price" data-price-for="${p.id}">${precioHtml(p)}</span></span>
+  <button type="button" class="btn" data-add="${p.id}" data-add-label="short" disabled>${p.precio != null ? 'Añadir' : 'Precio próximamente'}</button>
 </div>`;
 
   return page({
