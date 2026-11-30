@@ -13,6 +13,9 @@ export const isReal = (p) => !isPending(p.nombre) && p.imagenes.length > 0 && p.
 // Importes de envío (céntimos) leídos de tienda/productos.json
 export const ENVIO = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '../../tienda/productos.json'), 'utf8')).envio;
 export const eur = (c) => (c / 100).toFixed(2);
+export const precioHtml = (p) => (p.precio == null
+  ? '<span class="price-soon">Precio próximamente</span>'
+  : (p.precio / 100).toLocaleString('es-ES', { style: 'currency', currency: 'EUR' }));
 export const eurEs = (c) => (c % 100 === 0 ? String(c / 100) : eur(c).replace('.', ','));
 
 // Hueco de bloque con proporción real
@@ -175,7 +178,7 @@ export function card(p, list, index, productos) {
     ${p.etiqueta ? `<span class="tag">${esc(p.etiqueta)}</span>` : ''}
     <h3>${txt(p.nombre)}</h3>
     <p class="card-sub">${cardSub(p)}</p>
-    <div class="price" data-price-for="${p.id}"><span class="price-soon">Precio próximamente</span></div>
+    <div class="price" data-price-for="${p.id}">${precioHtml(p)}</div>
     ${ahorroPack(p, productos)}
   </a>`;
 }
