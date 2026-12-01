@@ -11,7 +11,7 @@ export function home(productos) {
   const cat = (...ids) => ids.flatMap((id) => productos.filter((p) => p.categoria === id));
   const cinta = Array.from({ length: 6 }, () => `<span class="cinta-item">${'Envío gratis en pedidos de 45 € o más'}${CINTA_ICO}</span>`).join('');
   const featMedia = feat.imagen_hero
-    ? `<img src="${esc(feat.imagen_hero)}" alt="${esc(feat.nombre)}" width="422" height="884">`
+    ? `<img src="${esc(feat.imagen_hero)}" alt="${esc(feat.nombre)}" width="422" height="884" fetchpriority="high">`
     : feat.imagenes && feat.imagenes[0]
     ? `<img src="${esc(feat.imagenes[0])}" alt="${esc(feat.nombre)}" width="1000" height="1000">`
     : hueco('foto del producto protagonista', '1/1');
@@ -33,7 +33,7 @@ ${CINTA_DEFS}
 
 <section class="sec bg-white" id="mas-vendidos">
   <div class="wrap">
-    ${sectionTitle('¿Primera vez?', 'Los más vendidos', '/tienda/productos/')}
+    ${sectionTitle('¿Primera vez?', 'Los más vendidos', '/tienda/productos')}
     ${carousel(['serum-sideral-peptide', 'champu-pro-keratin', 'polvo-texturizante', 'espuma-rizos'].map((id) => productos.find((p) => p.id === id)).map((p, i) => card(p, 'mas_vendidos', i, productos)), 'c4', 'Los más vendidos')}
   </div>
 </section>
@@ -48,21 +48,21 @@ ${CINTA_DEFS}
 
 <section class="sec bg-white" id="packs">
   <div class="wrap">
-    ${sectionTitle('', 'Packs', '/tienda/productos/#packs')}
+    ${sectionTitle('', 'Packs', '/tienda/productos#packs')}
     ${carousel(cat('packs').map((p, i) => card(p, 'packs', i, productos)), 'c3', 'Packs')}
   </div>
 </section>
 
 <section class="sec bg-white" id="cuidado-cabello">
   <div class="wrap">
-    ${sectionTitle('Para cada tipo de pelo', 'Cuidado del cabello', '/tienda/productos/#champus')}
+    ${sectionTitle('Para cada tipo de pelo', 'Cuidado del cabello', '/tienda/productos#champus')}
     ${carousel(cat('champus', 'tratamientos').map((p, i) => card(p, 'cuidado_cabello', i, productos)), 'c4', 'Cuidado del cabello')}
   </div>
 </section>
 
 <section class="sec bg-white" id="barba">
   <div class="wrap">
-    ${sectionTitle('', 'Barba', '/tienda/productos/#barba')}
+    ${sectionTitle('', 'Barba', '/tienda/productos#barba')}
     ${carousel(cat('barba').map((p, i) => card(p, 'barba', i, productos)), 'c4', 'Barba')}
   </div>
 </section>

@@ -25,7 +25,7 @@ export function product(p, productos, posts = []) {
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Mónaco', item: SITE + '/' },
       { '@type': 'ListItem', position: 2, name: 'Tienda', item: SITE + '/tienda' },
-      { '@type': 'ListItem', position: 3, name: catName, item: SITE + '/tienda/productos/#' + p.categoria },
+      { '@type': 'ListItem', position: 3, name: catName, item: SITE + '/tienda/productos#' + p.categoria },
       { '@type': 'ListItem', position: 4, name: crumbName, item: SITE + productUrl(p) },
     ],
   }];
@@ -73,7 +73,7 @@ export function product(p, productos, posts = []) {
   const faq = hasFaq ? p.faq.map((x) => `<details class="acc"><summary>${esc(x.p)}</summary><div class="acc-body"><p>${esc(x.r)}</p></div></details>`).join('') : [1, 2, 3, 4, 5, 6].map((i) => `<details class="acc"><summary>${huecoIn('pregunta ' + i)}</summary><div class="acc-body">${hueco('respuesta ' + i, '16/4')}</div></details>`).join('');
 
   const main = `
-<div class="wrap"><nav class="crumbs" aria-label="Migas de pan"><a href="/">Mónaco</a> / <a href="/tienda">Tienda</a> / <a href="/tienda/productos/#${p.categoria}">${esc(catName)}</a> / <span>${txt(crumbName)}</span></nav></div>
+<div class="wrap"><nav class="crumbs" aria-label="Migas de pan"><a href="/">Mónaco</a> / <a href="/tienda">Tienda</a> / <a href="/tienda/productos#${p.categoria}">${esc(catName)}</a> / <span>${txt(crumbName)}</span></nav></div>
 <section class="wrap pdp" aria-label="Producto">
   <div class="gallery">
     <div class="g-main"${p.textura ? ` data-tex="${p.textura}"` : ''}>${mainMedia}</div>
