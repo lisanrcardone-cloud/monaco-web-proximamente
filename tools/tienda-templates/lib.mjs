@@ -26,7 +26,7 @@ export const huecoIn = (label) => `<span class="hueco-in">[Pendiente: ${esc(labe
 // Texto que puede ser hueco (nombre sin definir)
 export const txt = (t) => (isPending(t) ? `<span class="hueco-in">${esc(t)}</span>` : esc(t));
 export const CATS = [['peinado', 'Peinado'], ['champus', 'Champús'], ['barba', 'Barba'], ['tratamientos', 'Tratamientos'], ['packs', 'Packs']];
-const catLinks = () => CATS.map(([id, n]) => `<li><a href="/tienda/productos/#${id}">${n}</a></li>`).join('') + '<li><a href="/tienda/productos/">Ver todo</a></li>';
+const catLinks = () => CATS.map(([id, n]) => `<li><a href="/tienda/productos#${id}">${n}</a></li>`).join('') + '<li><a href="/tienda/productos">Ver todo</a></li>';
 export const cardSub = (p) => `${esc(p.marca)}${p.formato ? ' · ' + esc(p.formato) : ''}`;
 export const productUrl = (p) => `/tienda/producto/${p.slug}`;
 
@@ -108,10 +108,10 @@ export function header(productos) {
       <ul class="nav-list">
         <li class="has-sub"><button type="button" class="nav-btn" aria-expanded="false" aria-controls="sub-productos">Productos <span class="chev" aria-hidden="true"></span></button>
           <ul class="sub" id="sub-productos">${subs}</ul></li>
-        <li><a href="/tienda/#mas-vendidos">Más vendidos</a></li>
-        <li><a href="/tienda/#packs">Packs</a></li>
+        <li><a href="/tienda#mas-vendidos">Más vendidos</a></li>
+        <li><a href="/tienda#packs">Packs</a></li>
         <li class="has-sub has-sub--end"><button type="button" class="nav-btn" aria-expanded="false" aria-controls="sub-barberia">La barbería <span class="chev" aria-hidden="true"></span></button>
-          <ul class="sub" id="sub-barberia"><li><a href="/#servicios">Servicios</a></li><li><a href="/about">Quiénes somos</a></li><li><a href="/tienda/">Tienda</a></li><li><a href="/blog">Blog</a></li><li><a href="/#donde-encontrarnos">Dónde encontrarnos</a></li><li><a href="/contact">Contacto</a></li><li><a href="/">Inicio de la barbería</a></li></ul></li>
+          <ul class="sub" id="sub-barberia"><li><a href="/#servicios">Servicios</a></li><li><a href="/about">Quiénes somos</a></li><li><a href="/tienda">Tienda</a></li><li><a href="/blog">Blog</a></li><li><a href="/#donde-encontrarnos">Dónde encontrarnos</a></li><li><a href="/contact">Contacto</a></li><li><a href="/">Inicio de la barbería</a></li></ul></li>
       </ul>
     </nav>
     <div class="head-actions">
