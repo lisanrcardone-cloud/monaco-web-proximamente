@@ -1,5 +1,5 @@
 // Utilidades y piezas comunes (cabecera, pie, huecos) de la tienda.
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 export const SITE = 'https://www.monacobarberia.com';
@@ -16,6 +16,19 @@ export const eur = (c) => (c / 100).toFixed(2);
 export const precioHtml = (p) => (p.precio == null
   ? '<span class="price-soon">Precio próximamente</span>'
   : (p.precio / 100).toLocaleString('es-ES', { style: 'currency', currency: 'EUR' }));
+// Variantes responsive de las fotos (tools/img-variantes.py). Sin manifiesto o sin variante: ''.
+const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '../..');
+let VARIANTES = null;
+export function imgSet(src, sizes) {
+  if (VARIANTES === null) {
+    try { VARIANTES = JSON.parse(readFileSync(join(RAIZ, 'assets/tienda/productos/variantes.json'), 'utf8')); } catch { VARIANTES = {}; }
+  }
+  const e = Object.prototype.hasOwnProperty.call(VARIANTES, src) ? VARIANTES[src] : null;
+  if (!e || !e.v || !e.v['400'] || !e.v['600']) return '';
+  if (![src, e.v['400'], e.v['600']].every((f) => existsSync(join(RAIZ, f)))) return '';
+  return ` srcset="${esc(e.v['400'])} 400w, ${esc(e.v['600'])} 600w, ${esc(src)} ${e.w}w" sizes="${esc(sizes)}"`;
+}
+export const SIZES_CARD = '(max-width: 900px) 78vw, 300px';
 export const eurEs = (c) => (c % 100 === 0 ? String(c / 100) : eur(c).replace('.', ','));
 
 // Hueco de bloque con proporción real
@@ -171,7 +184,7 @@ export function ahorroPack(p, productos) {
 
 export function card(p, list, index, productos) {
   const media = p.imagenes && p.imagenes[0]
-    ? `<img src="${esc(p.imagenes[0])}" alt="${esc(p.nombre)}" width="1000" height="1000" loading="lazy">`
+    ? `<img src="${esc(p.imagenes[0])}"${imgSet(p.imagenes[0], SIZES_CARD)} alt="${esc(p.nombre)}" width="1000" height="1000" loading="lazy">`
     : hueco('foto del producto', '1/1');
   return `<a class="card" href="${productUrl(p)}" data-cat="${p.categoria}" data-list="${list}" data-item="${p.id}" data-index="${index}">
     <div class="card-media"${p.textura ? ` data-tex="${p.textura}"` : ''}>${media}</div>
