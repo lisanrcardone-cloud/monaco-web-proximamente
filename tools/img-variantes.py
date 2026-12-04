@@ -11,7 +11,7 @@ EXT = ('.webp', '.jpg', '.jpeg', '.png')
 manifest = {}
 for name in sorted(os.listdir(DIR)):
     base, ext = os.path.splitext(name)
-    if ext.lower() not in EXT or base.endswith(('-400', '-600')):
+    if ext.lower() not in EXT or base.endswith(('-400', '-600', '-800')):
         continue
     path = os.path.join(DIR, name)
     with Image.open(path) as im:
@@ -19,7 +19,9 @@ for name in sorted(os.listdir(DIR)):
         if w <= 600:
             continue
         v = {}
-        for t in (400, 600):
+        for t in (400, 600, 800):
+            if t == 800 and w <= 800:
+                continue
             out = os.path.join(DIR, f'{base}-{t}.webp')
             if not (os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(path)):
                 th = round(h * t / w)

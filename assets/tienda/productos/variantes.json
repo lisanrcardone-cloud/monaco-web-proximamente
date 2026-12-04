@@ -3,119 +3,136 @@
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/barba-aceite-400.webp",
-      "600": "/assets/tienda/productos/barba-aceite-600.webp"
+      "600": "/assets/tienda/productos/barba-aceite-600.webp",
+      "800": "/assets/tienda/productos/barba-aceite-800.webp"
     }
   },
   "/assets/tienda/productos/barba-balsamo.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/barba-balsamo-400.webp",
-      "600": "/assets/tienda/productos/barba-balsamo-600.webp"
+      "600": "/assets/tienda/productos/barba-balsamo-600.webp",
+      "800": "/assets/tienda/productos/barba-balsamo-800.webp"
     }
   },
   "/assets/tienda/productos/barba-champu.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/barba-champu-400.webp",
-      "600": "/assets/tienda/productos/barba-champu-600.webp"
+      "600": "/assets/tienda/productos/barba-champu-600.webp",
+      "800": "/assets/tienda/productos/barba-champu-800.webp"
     }
   },
   "/assets/tienda/productos/barba-serum.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/barba-serum-400.webp",
-      "600": "/assets/tienda/productos/barba-serum-600.webp"
+      "600": "/assets/tienda/productos/barba-serum-600.webp",
+      "800": "/assets/tienda/productos/barba-serum-800.webp"
     }
   },
   "/assets/tienda/productos/cera-extra-hold.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/cera-extra-hold-400.webp",
-      "600": "/assets/tienda/productos/cera-extra-hold-600.webp"
+      "600": "/assets/tienda/productos/cera-extra-hold-600.webp",
+      "800": "/assets/tienda/productos/cera-extra-hold-800.webp"
     }
   },
   "/assets/tienda/productos/cera-matte-hold-v3.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/cera-matte-hold-v3-400.webp",
-      "600": "/assets/tienda/productos/cera-matte-hold-v3-600.webp"
+      "600": "/assets/tienda/productos/cera-matte-hold-v3-600.webp",
+      "800": "/assets/tienda/productos/cera-matte-hold-v3-800.webp"
     }
   },
   "/assets/tienda/productos/cera-matte-hold.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/cera-matte-hold-400.webp",
-      "600": "/assets/tienda/productos/cera-matte-hold-600.webp"
+      "600": "/assets/tienda/productos/cera-matte-hold-600.webp",
+      "800": "/assets/tienda/productos/cera-matte-hold-800.webp"
     }
   },
   "/assets/tienda/productos/cera-medium-hold.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/cera-medium-hold-400.webp",
-      "600": "/assets/tienda/productos/cera-medium-hold-600.webp"
+      "600": "/assets/tienda/productos/cera-medium-hold-600.webp",
+      "800": "/assets/tienda/productos/cera-medium-hold-800.webp"
     }
   },
   "/assets/tienda/productos/champu-anticaida-2.jpg": {
     "w": 822,
     "v": {
       "400": "/assets/tienda/productos/champu-anticaida-2-400.webp",
-      "600": "/assets/tienda/productos/champu-anticaida-2-600.webp"
+      "600": "/assets/tienda/productos/champu-anticaida-2-600.webp",
+      "800": "/assets/tienda/productos/champu-anticaida-2-800.webp"
     }
   },
   "/assets/tienda/productos/champu-anticaida.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-anticaida-400.webp",
-      "600": "/assets/tienda/productos/champu-anticaida-600.webp"
+      "600": "/assets/tienda/productos/champu-anticaida-600.webp",
+      "800": "/assets/tienda/productos/champu-anticaida-800.webp"
     }
   },
   "/assets/tienda/productos/champu-anticaspa-2.jpg": {
     "w": 839,
     "v": {
       "400": "/assets/tienda/productos/champu-anticaspa-2-400.webp",
-      "600": "/assets/tienda/productos/champu-anticaspa-2-600.webp"
+      "600": "/assets/tienda/productos/champu-anticaspa-2-600.webp",
+      "800": "/assets/tienda/productos/champu-anticaspa-2-800.webp"
     }
   },
   "/assets/tienda/productos/champu-anticaspa.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-anticaspa-400.webp",
-      "600": "/assets/tienda/productos/champu-anticaspa-600.webp"
+      "600": "/assets/tienda/productos/champu-anticaspa-600.webp",
+      "800": "/assets/tienda/productos/champu-anticaspa-800.webp"
     }
   },
   "/assets/tienda/productos/champu-cabello-graso-2.jpg": {
     "w": 825,
     "v": {
       "400": "/assets/tienda/productos/champu-cabello-graso-2-400.webp",
-      "600": "/assets/tienda/productos/champu-cabello-graso-2-600.webp"
+      "600": "/assets/tienda/productos/champu-cabello-graso-2-600.webp",
+      "800": "/assets/tienda/productos/champu-cabello-graso-2-800.webp"
     }
   },
   "/assets/tienda/productos/champu-cabello-graso.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-cabello-graso-400.webp",
-      "600": "/assets/tienda/productos/champu-cabello-graso-600.webp"
+      "600": "/assets/tienda/productos/champu-cabello-graso-600.webp",
+      "800": "/assets/tienda/productos/champu-cabello-graso-800.webp"
     }
   },
   "/assets/tienda/productos/champu-color-care.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-color-care-400.webp",
-      "600": "/assets/tienda/productos/champu-color-care-600.webp"
+      "600": "/assets/tienda/productos/champu-color-care-600.webp",
+      "800": "/assets/tienda/productos/champu-color-care-800.webp"
     }
   },
   "/assets/tienda/productos/champu-cuero-sensible-2.jpg": {
     "w": 835,
     "v": {
       "400": "/assets/tienda/productos/champu-cuero-sensible-2-400.webp",
-      "600": "/assets/tienda/productos/champu-cuero-sensible-2-600.webp"
+      "600": "/assets/tienda/productos/champu-cuero-sensible-2-600.webp",
+      "800": "/assets/tienda/productos/champu-cuero-sensible-2-800.webp"
     }
   },
   "/assets/tienda/productos/champu-cuero-sensible.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-cuero-sensible-400.webp",
-      "600": "/assets/tienda/productos/champu-cuero-sensible-600.webp"
+      "600": "/assets/tienda/productos/champu-cuero-sensible-600.webp",
+      "800": "/assets/tienda/productos/champu-cuero-sensible-800.webp"
     }
   },
   "/assets/tienda/productos/champu-nutri-repair-2.jpg": {
@@ -129,7 +146,8 @@
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-nutri-repair-400.webp",
-      "600": "/assets/tienda/productos/champu-nutri-repair-600.webp"
+      "600": "/assets/tienda/productos/champu-nutri-repair-600.webp",
+      "800": "/assets/tienda/productos/champu-nutri-repair-800.webp"
     }
   },
   "/assets/tienda/productos/champu-pro-keratin-2.jpg": {
@@ -143,84 +161,96 @@
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/champu-pro-keratin-400.webp",
-      "600": "/assets/tienda/productos/champu-pro-keratin-600.webp"
+      "600": "/assets/tienda/productos/champu-pro-keratin-600.webp",
+      "800": "/assets/tienda/productos/champu-pro-keratin-800.webp"
     }
   },
   "/assets/tienda/productos/espuma-rizos.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/espuma-rizos-400.webp",
-      "600": "/assets/tienda/productos/espuma-rizos-600.webp"
+      "600": "/assets/tienda/productos/espuma-rizos-600.webp",
+      "800": "/assets/tienda/productos/espuma-rizos-800.webp"
     }
   },
   "/assets/tienda/productos/pack-autocuidado.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-autocuidado-400.webp",
-      "600": "/assets/tienda/productos/pack-autocuidado-600.webp"
+      "600": "/assets/tienda/productos/pack-autocuidado-600.webp",
+      "800": "/assets/tienda/productos/pack-autocuidado-800.webp"
     }
   },
   "/assets/tienda/productos/pack-peinado-v3.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-peinado-v3-400.webp",
-      "600": "/assets/tienda/productos/pack-peinado-v3-600.webp"
+      "600": "/assets/tienda/productos/pack-peinado-v3-600.webp",
+      "800": "/assets/tienda/productos/pack-peinado-v3-800.webp"
     }
   },
   "/assets/tienda/productos/pack-peinado.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-peinado-400.webp",
-      "600": "/assets/tienda/productos/pack-peinado-600.webp"
+      "600": "/assets/tienda/productos/pack-peinado-600.webp",
+      "800": "/assets/tienda/productos/pack-peinado-800.webp"
     }
   },
   "/assets/tienda/productos/pack-reparacion.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-reparacion-400.webp",
-      "600": "/assets/tienda/productos/pack-reparacion-600.webp"
+      "600": "/assets/tienda/productos/pack-reparacion-600.webp",
+      "800": "/assets/tienda/productos/pack-reparacion-800.webp"
     }
   },
   "/assets/tienda/productos/pack-rizos-v3.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-rizos-v3-400.webp",
-      "600": "/assets/tienda/productos/pack-rizos-v3-600.webp"
+      "600": "/assets/tienda/productos/pack-rizos-v3-600.webp",
+      "800": "/assets/tienda/productos/pack-rizos-v3-800.webp"
     }
   },
   "/assets/tienda/productos/pack-rizos.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-rizos-400.webp",
-      "600": "/assets/tienda/productos/pack-rizos-600.webp"
+      "600": "/assets/tienda/productos/pack-rizos-600.webp",
+      "800": "/assets/tienda/productos/pack-rizos-800.webp"
     }
   },
   "/assets/tienda/productos/pack-textura-v3.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-textura-v3-400.webp",
-      "600": "/assets/tienda/productos/pack-textura-v3-600.webp"
+      "600": "/assets/tienda/productos/pack-textura-v3-600.webp",
+      "800": "/assets/tienda/productos/pack-textura-v3-800.webp"
     }
   },
   "/assets/tienda/productos/pack-textura.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/pack-textura-400.webp",
-      "600": "/assets/tienda/productos/pack-textura-600.webp"
+      "600": "/assets/tienda/productos/pack-textura-600.webp",
+      "800": "/assets/tienda/productos/pack-textura-800.webp"
     }
   },
   "/assets/tienda/productos/polvo-texturizante-v3.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/polvo-texturizante-v3-400.webp",
-      "600": "/assets/tienda/productos/polvo-texturizante-v3-600.webp"
+      "600": "/assets/tienda/productos/polvo-texturizante-v3-600.webp",
+      "800": "/assets/tienda/productos/polvo-texturizante-v3-800.webp"
     }
   },
   "/assets/tienda/productos/polvo-texturizante.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/polvo-texturizante-400.webp",
-      "600": "/assets/tienda/productos/polvo-texturizante-600.webp"
+      "600": "/assets/tienda/productos/polvo-texturizante-600.webp",
+      "800": "/assets/tienda/productos/polvo-texturizante-800.webp"
     }
   },
   "/assets/tienda/productos/serum-sideral-peptide-2.jpg": {
@@ -234,21 +264,24 @@
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/serum-sideral-peptide-400.webp",
-      "600": "/assets/tienda/productos/serum-sideral-peptide-600.webp"
+      "600": "/assets/tienda/productos/serum-sideral-peptide-600.webp",
+      "800": "/assets/tienda/productos/serum-sideral-peptide-800.webp"
     }
   },
   "/assets/tienda/productos/spray-sal-marina-v3.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/spray-sal-marina-v3-400.webp",
-      "600": "/assets/tienda/productos/spray-sal-marina-v3-600.webp"
+      "600": "/assets/tienda/productos/spray-sal-marina-v3-600.webp",
+      "800": "/assets/tienda/productos/spray-sal-marina-v3-800.webp"
     }
   },
   "/assets/tienda/productos/spray-sal-marina.webp": {
     "w": 1000,
     "v": {
       "400": "/assets/tienda/productos/spray-sal-marina-400.webp",
-      "600": "/assets/tienda/productos/spray-sal-marina-600.webp"
+      "600": "/assets/tienda/productos/spray-sal-marina-600.webp",
+      "800": "/assets/tienda/productos/spray-sal-marina-800.webp"
     }
   }
 }

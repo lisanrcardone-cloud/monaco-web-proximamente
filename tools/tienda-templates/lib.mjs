@@ -26,7 +26,8 @@ export function imgSet(src, sizes) {
   const e = Object.prototype.hasOwnProperty.call(VARIANTES, src) ? VARIANTES[src] : null;
   if (!e || !e.v || !e.v['400'] || !e.v['600']) return '';
   if (![src, e.v['400'], e.v['600']].every((f) => existsSync(join(RAIZ, f)))) return '';
-  return ` srcset="${esc(e.v['400'])} 400w, ${esc(e.v['600'])} 600w, ${esc(src)} ${e.w}w" sizes="${esc(sizes)}"`;
+  const v8 = e.v['800'] && existsSync(join(RAIZ, e.v['800'])) ? `${esc(e.v['800'])} 800w, ` : '';
+  return ` srcset="${esc(e.v['400'])} 400w, ${esc(e.v['600'])} 600w, ${v8}${esc(src)} ${e.w}w" sizes="${esc(sizes)}"`;
 }
 export const SIZES_CARD = '(max-width: 900px) 78vw, 300px';
 export const eurEs = (c) => (c % 100 === 0 ? String(c / 100) : eur(c).replace('.', ','));
