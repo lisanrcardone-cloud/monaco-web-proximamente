@@ -56,9 +56,13 @@ El resultado son ondas y volumen sin apelmazar.
 
 **Pelo con onda o rizo al que le falta volumen.** El spray le da movimiento, y la [espuma de rizos](/tienda/producto/espuma-rizos/) define el rizo y quita el encrespamiento. Los dos van en el [Pack Rizos](/tienda/producto/pack-rizos/). La espuma es un aerosol, así que ese pack solo se puede recoger en la barbería.
 
+**Pelo fino o grueso, corto o largo, con entradas o sin ellas.** Sirve para todos. Tener entradas no cambia nada a la hora de usarlo.
+
 **Si buscas un peinado duro que no se mueva.** No es lo tuyo. Su textura es ligera: no apelmaza ni endurece.
 
 ## Errores comunes con el spray de sal
+
+**Echar demasiado.** Es el fallo que más vemos en los clientes que ya lo usan. Con el pelo húmedo bastan 4 pulverizaciones, o 5 si tienes mucho pelo.
 
 **Echarlo y no hacer nada más.** "Me lo echo y no hace nada" es una de las quejas que más se repiten en los comentarios de vídeos sobre el spray. Casi siempre falla la técnica: falta apretar el pelo y secarlo dando forma.
 
@@ -72,7 +76,9 @@ El resultado son ondas y volumen sin apelmazar.
 
 ## ¿El spray de sal reseca el pelo?
 
-Es la duda que más sale en los comentarios. Lo que podemos decirte es lo que pone el fabricante: lleva proteínas de maíz, trigo y soja para cuidar el pelo, filtro UV y protección contra el calor del secador.
+Es la duda que más sale en los comentarios. Si te lo echas mucho y todos los días, sí: a la larga reseca el pelo, como cualquier otro producto de peinado. Con 4 o 5 pulverizaciones tienes suficiente y no hace falta usarlo a diario. Puedes hacerlo, pero con el tiempo el pelo lo nota.
+
+Lo que pone el fabricante: lleva proteínas de maíz, trigo y soja para cuidar el pelo, filtro UV y protección contra el calor del secador.
 
 ## Dónde comprarlo en Vigo y cuándo te llega
 
@@ -101,6 +107,14 @@ Sí. El spray protege el pelo del calor del secador y lleva filtro UV contra el 
 ### ¿Se puede combinar con polvo texturizante?
 
 Sí. Es el Pack Textura: primero el spray con el pelo húmedo y lo secas. Después, un poco de polvo en la raíz y peinas con los dedos.
+
+### ¿Sirve para pelo fino o con entradas?
+
+Sí. Sirve para pelo fino o grueso, liso u ondulado, corto o largo. Tener entradas no cambia nada.
+
+### ¿Se puede usar todos los días?
+
+Se puede, pero no hace falta. Usado mucho y a diario, a la larga reseca el pelo, como cualquier producto. Con 4 o 5 pulverizaciones es suficiente.
 
 ### ¿Cuándo me llega?
 

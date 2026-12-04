@@ -116,7 +116,9 @@ ${vid
   ? sec('como-usarlo', 'Cómo usarlo', `<div class="steps steps-full">${p.pasos.map((x) => `<div><h3>${esc(x.titulo)}</h3><p>${esc(x.texto)}</p></div>`).join('')}</div>`, 'sec-alt')
   : sec('como-usarlo', 'Cómo usarlo', `<div class="split"><div class="steps">${[1, 2, 3, 4].map((i) => `<div><h3>${huecoIn('paso ' + i)}</h3>${hueco('texto del paso ' + i, '16/7')}</div>`).join('')}</div>${hueco('vídeo de uso', '9/16')}</div>`, 'sec-alt', 'tener el modo de uso')}
 ${sec('evolucion', 'Evolución', `<div class="timeline">${[['1', 'día 1'], ['7', 'día 7'], ['30', 'día 30']].map(([k, l]) => `<div><h3>${huecoIn(l)}</h3>${hueco('foto del ' + l, '3/4')}</div>`).join('')}</div>`, '', 'tener fotos de evolución')}
-${sec('opinion', 'Opinión del barbero', `<div class="split">${hueco('foto del barbero', '3/4')}${hueco('opinión del barbero', '16/9')}</div>`, 'sec-alt', 'tener la opinión del barbero')}
+${p.opinion_barbero
+  ? sec('opinion', 'Opinión del barbero', `<blockquote class="pdp-opinion" style="max-width:780px;margin-inline:auto;display:grid;gap:1rem;line-height:1.6">${p.opinion_barbero.map((x) => `<p>${esc(x)}</p>`).join('')}<footer><strong>Equipo de Mónaco Barbershop</strong></footer></blockquote>`, 'sec-alt')
+  : sec('opinion', 'Opinión del barbero', `<div class="split">${hueco('foto del barbero', '3/4')}${hueco('opinión del barbero', '16/9')}</div>`, 'sec-alt', 'tener la opinión del barbero')}
 ${sec('comparativa', 'Comparativa', `<div class="compare">${hueco('comparativa: criterios', '4/3')}${hueco('comparativa: Mónaco', '4/3')}${hueco('comparativa: otros', '4/3')}</div>`, '', 'tener la comparativa validada')}
 ${p.ingredientes_destacados
   ? sec('ingredientes-destacados', 'Ingredientes destacados', `<div class="grid3">${p.ingredientes_destacados.map((x) => `<div class="ing-card"><h3>${esc(x.nombre)}</h3><p>${esc(x.beneficio)}</p></div>`).join('')}</div>`, 'sec-alt')

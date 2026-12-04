@@ -31,6 +31,12 @@
     {
       "id": "polvo-texturizante",
       "slug": "polvo-texturizante",
+      "opinion_barbero": [
+        "En la barbería lo usamos sobre todo en cortes cortos, o en pelo largo cuando buscamos mucha textura con un peinado hacia adelante. A veces lo combinamos con cera, pero en casa no hace falta.",
+        "Fija alto, pero no es una laca: el pelo no se queda inmóvil. Te lo deja para peinarlo, texturizarlo y colocarlo como más te guste.",
+        "Se usa muy poco: unas cinco sacudidas del bote, primero en la raíz y luego por encima.",
+        "Con la cantidad normal se quita con agua. Si te pasas, lávalo con champú, y bien, para sacar todo el producto."
+      ],
       "categoria": "peinado",
       "textura": "polvo",
       "marca": "Ossion",
@@ -93,6 +99,12 @@
     {
       "id": "spray-sal-marina",
       "slug": "spray-sal-marina",
+      "opinion_barbero": [
+        "En la barbería lo usamos con el pelo húmedo: cuatro o cinco pulverizaciones, según la cantidad de pelo, y queda muy bien. Da un despeinado suave, moderado, tanto en cortes cortos como largos. Puedes secarlo con secador o dejar que se seque solo; el resultado es bueno igual.",
+        "Sirve para pelo fino, grueso u ondulado, corto o largo, tengas entradas o no.",
+        "El error que más vemos en quien ya lo usa es ponerse muchísimo. No hace falta tanto.",
+        "¿Reseca? Si usas mucho cada día, a la larga sí, como pasa con cualquier producto de pelo. Con un poco basta, y no hace falta ponerlo todos los días."
+      ],
       "categoria": "peinado",
       "textura": "spray",
       "marca": "Ossion",
@@ -218,6 +230,10 @@
     {
       "id": "cera-matte-hold",
       "slug": "cera-matte-hold",
+      "opinion_barbero": [
+        "Para pelo corto o medio recomendamos apenas la punta de un dedo, lo que ocupa una uña. Repártela bien entre las manos y luego por todo el pelo.",
+        "Si te pasas, lávalo con agua y champú y empieza de cero."
+      ],
       "categoria": "peinado",
       "textura": null,
       "marca": "Ossion",
