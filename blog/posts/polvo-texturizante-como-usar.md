@@ -1,8 +1,8 @@
 ---
-titulo: "Polvo texturizante: qué es y cómo se usa paso a paso"
+titulo: Polvo texturizante: qué es y cómo se usa paso a paso
 slug: polvo-texturizante-como-usar
-meta_title: "Polvo texturizante: qué es y cómo se usa | Mónaco Barbershop"
-meta_description: "Cómo usar el polvo texturizante: pelo seco, unas 5 sacudidas del bote en la raíz y peinar con los dedos. Paso a paso, errores comunes y dudas."
+meta_title: Polvo texturizante: qué es y cómo se usa | Mónaco Barbershop
+meta_description: Cómo usar el polvo texturizante: pelo seco, unas 5 sacudidas del bote en la raíz y peinar con los dedos. Paso a paso, errores comunes y dudas.
 busqueda_principal: cómo usar polvo texturizante
 tipo: producto
 categoria: Consejos de barbero
