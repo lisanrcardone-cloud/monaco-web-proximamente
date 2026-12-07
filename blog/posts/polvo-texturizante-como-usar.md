@@ -10,10 +10,10 @@ resumen: Pelo seco, unas 5 sacudidas del bote en la raíz y peinas con los dedos
 producto: polvo-texturizante
 secundarios: pack-textura, pack-peinado
 autor: Equipo de Mónaco Barbershop
-estado: borrador
-aprobado_por:
-fecha_aprobacion:
-fecha_publicacion:
+estado: aprobado
+aprobado_por: usuario (chat 4-dic-2026, publicación programada)
+fecha_aprobacion: 2026-12-04
+fecha_publicacion: 2026-12-07
 ---
 
 El polvo texturizante es un producto de peinado en polvo que levanta el pelo desde la raíz y lo deja mate. Se usa con el pelo seco: das la vuelta al bote, echas unas 5 sacudidas en la raíz y peinas con los dedos. No se aclara.
