@@ -18,21 +18,27 @@
 <meta property="og:image:alt" content="Pack Textura de Mónaco Barbershop: spray de sal y polvo texturizante">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.monacobarberia.com/assets/tienda/og-tienda.jpg">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EHWP4106KW"></script>
+<!-- Google tag (gtag.js), carga diferida -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-EHWP4106KW', (function () { try { var q = location.search; if (/[?&]interno=1/.test(q)) localStorage.setItem('mb_interno', '1'); if (/[?&]interno=0/.test(q)) localStorage.removeItem('mb_interno'); return localStorage.getItem('mb_interno') ? { traffic_type: 'internal' } : {}; } catch (e) { return {}; } })());
-</script>
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "y8hbbvzzyc");
+  window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  (function (w, d) {
+    var hecho = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    function js(src) { var s = d.createElement('script'); s.async = true; s.src = src; d.head.appendChild(s); }
+    function cargar() {
+      if (hecho) return; hecho = true;
+      evs.forEach(function (e) { w.removeEventListener(e, cargar, true); });
+      w.removeEventListener('load', cargar);
+      js('https://www.googletagmanager.com/gtag/js?id=G-EHWP4106KW');
+      js('https://www.clarity.ms/tag/y8hbbvzzyc');
+    }
+    evs.forEach(function (e) { w.addEventListener(e, cargar, { capture: true, passive: true }); });
+    if (d.readyState === 'complete') cargar(); else w.addEventListener('load', cargar);
+  })(window, document);
 </script>
 <link rel="icon" type="image/x-icon" href="/assets/favicon.ico?v=20260826">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20260826">
@@ -42,6 +48,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-400-500-600.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/jost-400-500.woff2" crossorigin>
 <link rel="stylesheet" href="/tienda/tienda.css">
+<link rel="preload" as="image" href="/assets/tienda/texturas/tratamientos.webp" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

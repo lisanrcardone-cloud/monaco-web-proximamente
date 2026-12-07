@@ -142,6 +142,8 @@ ${sec('resenas', 'Reseñas', `<div class="reviews-box">${hueco('valoración medi
     bodyClass: 'pdp-page',
     bodyAttrs: `data-product-id="${p.id}"`,
     productos, main, jsonld: ld,
+    // La textura de fondo de la foto principal es el LCP de la ficha en móvil y solo se descubre al leer el CSS.
+    preloadImg: p.textura && hasImg ? `/assets/tienda/texturas/${p.textura}.webp` : null,
   });
 }
 
