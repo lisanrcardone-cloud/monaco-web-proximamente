@@ -17,7 +17,7 @@ ${ps.map((p, i) => card(p, 'catalogo', i, productos)).join('\n')}
 <section class="sec bg-white catalog">
   <div class="wrap">
     ${sectionTitle('', 'Todos los productos').replace('<h2', '<h1').replace('</h2>', '</h1>')}
-    <p>Los productos de peinado, pelo y barba que vendemos en Mónaco Barbershop, la barbería de la Rúa de Venezuela 71 en Vigo: ceras, polvo texturizante, spray de sal marina, champús para cada tipo de pelo, cuidado de barba y packs. El envío a península cuesta 4,95 € y es gratis desde 45 €; también puedes recogerlo gratis en la barbería. ¿Dudas con cuál usar? Mira <a href="/blog/polvo-texturizante-como-usar">cómo se usa el polvo texturizante</a> o <a href="/blog/spray-sal-marina-como-usar">el spray de sal marina paso a paso</a>.</p>
+    <p class="cat-intro">Los productos de peinado, pelo y barba que vendemos en Mónaco Barbershop, la barbería de la Rúa de Venezuela 71 en Vigo: ceras, polvo texturizante, spray de sal marina, champús para cada tipo de pelo, cuidado de barba y packs. El envío a península cuesta 4,95&nbsp;€ y es gratis desde 45&nbsp;€; también puedes recogerlo gratis en la barbería. ¿Dudas con cuál usar? Mira <a href="/blog/polvo-texturizante-como-usar">cómo se usa el polvo texturizante</a> o <a href="/blog/spray-sal-marina-como-usar">el spray de sal marina paso a paso</a>.</p>
     <div class="chips" role="group" aria-label="Filtrar por categoría">${chips}</div>
     ${secs}
   </div>
