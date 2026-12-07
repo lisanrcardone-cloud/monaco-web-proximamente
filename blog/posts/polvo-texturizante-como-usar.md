@@ -66,6 +66,8 @@ Usamos el polvo sobre todo en cortes cortos. También en pelo largo cuando busca
 
 A veces lo combinamos con cera. En casa no hace falta: el polvo solo ya hace bastante, y con cera encima puede quedar demasiado.
 
+Si quieres compararlo con las ceras y el spray, aquí tienes [todos los productos de peinado](/tienda/productos#peinado).
+
 ## Errores comunes al usar polvo texturizante
 
 **Echarlo con el pelo mojado.** El polvo va con el pelo seco. Si quieres preparar el pelo cuando aún está húmedo, eso le toca al spray de sal marina, que se pulveriza en húmedo.

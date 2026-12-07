@@ -21,7 +21,7 @@ video_fecha: 2026-11-18
 video_duracion: PT28S
 ---
 
-El spray de sal marina va con el pelo húmedo, no mojado. Pulverizas 4 o 5 veces en los largos y las puntas, aprietas el pelo con la mano de abajo arriba y lo secas dando forma con los dedos. Si te lo echas en seco y no haces nada más, lo normal es que no notes casi nada.
+El spray de sal marina para el pelo de hombre va con el pelo húmedo, no mojado. Pulverizas 4 o 5 veces en los largos y las puntas, aprietas el pelo con la mano de abajo arriba y lo secas dando forma con los dedos. Si te lo echas en seco y no haces nada más, lo normal es que no notes casi nada.
 
 ## Cómo usar el spray de sal marina, paso a paso
 
@@ -85,6 +85,8 @@ Lo que pone el fabricante: lleva proteínas de maíz, trigo y soja para cuidar e
 El [spray de sal marina](/tienda/producto/spray-sal-marina/) cuesta 12,50 €. Si lo quieres con el polvo texturizante, el [Pack Textura](/tienda/producto/pack-textura/) cuesta 23 €. Con la espuma de rizos, el [Pack Rizos](/tienda/producto/pack-rizos/) cuesta 23 € y solo se recoge en la barbería.
 
 Puedes recogerlo gratis en la barbería, en la Rúa de Venezuela 71 (Vigo). Si te lo enviamos, lo preparamos en 24-48 h y en total lo tienes en 3-6 días laborables en la península (Correos) y en 4-7 en Baleares. El envío a la península cuesta 4,95 € y es gratis a partir de 45 €. A Baleares cuesta 6,95 €.
+
+Y si quieres combinarlo con otra cosa, mira [el resto de productos de peinado](/tienda/productos#peinado).
 
 ## Preguntas frecuentes
 
