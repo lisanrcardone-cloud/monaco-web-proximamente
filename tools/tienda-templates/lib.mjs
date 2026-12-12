@@ -48,24 +48,33 @@ export const productUrl = (p) => `/tienda/producto/${p.slug}`;
 let BLOG = false;
 export const setHayBlog = (v) => { BLOG = !!v; };
 
-const GA = `<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EHWP4106KW"></script>
+// gtag() y la cola de Clarity se definen ya; los scripts (gtag/js y Clarity) se piden tras
+// la carga de la página o la primera interacción, lo que llegue antes. Lo registrado antes
+// espera en dataLayer / clarity.q y se envía al llegar el script (velocidad móvil, tarea 07).
+const GA = `<!-- Google tag (gtag.js), carga diferida -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-EHWP4106KW', (function () { try { var q = location.search; if (/[?&]interno=1/.test(q)) localStorage.setItem('mb_interno', '1'); if (/[?&]interno=0/.test(q)) localStorage.removeItem('mb_interno'); return localStorage.getItem('mb_interno') ? { traffic_type: 'internal' } : {}; } catch (e) { return {}; } })());
-</script>
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "y8hbbvzzyc");
+  window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  (function (w, d) {
+    var hecho = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    function js(src) { var s = d.createElement('script'); s.async = true; s.src = src; d.head.appendChild(s); }
+    function cargar() {
+      if (hecho) return; hecho = true;
+      evs.forEach(function (e) { w.removeEventListener(e, cargar, true); });
+      w.removeEventListener('load', cargar);
+      js('https://www.googletagmanager.com/gtag/js?id=G-EHWP4106KW');
+      js('https://www.clarity.ms/tag/y8hbbvzzyc');
+    }
+    evs.forEach(function (e) { w.addEventListener(e, cargar, { capture: true, passive: true }); });
+    if (d.readyState === 'complete') cargar(); else w.addEventListener('load', cargar);
+  })(window, document);
 </script>`;
 
-export function page({ title, description, path, bodyAttrs = '', bodyClass = '', main, productos, jsonld = [], noindex = false, ogType = 'website', image = null, hayBlog = BLOG }) {
+export function page({ title, description, path, bodyAttrs = '', bodyClass = '', main, productos, jsonld = [], noindex = false, ogType = 'website', image = null, hayBlog = BLOG, preloadImg = null }) {
   const img = image || { url: `${SITE}/assets/tienda/og-tienda.jpg`, width: 1200, height: 630, alt: 'Pack Textura de Mónaco Barbershop: spray de sal y polvo texturizante' };
   const ld = jsonld.map((o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n</script>`).join('\n');
   return `<!doctype html>
@@ -97,7 +106,7 @@ ${GA}
 <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-400-500-600.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/jost-400-500.woff2" crossorigin>
 <link rel="stylesheet" href="/tienda/tienda.css">
-${ld}
+${preloadImg ? `<link rel="preload" as="image" href="${esc(preloadImg)}" fetchpriority="high">\n` : ''}${ld}
 </head>
 <body class="${bodyClass}" ${bodyAttrs}>
 <a class="skip-link" href="#main">Saltar al contenido</a>
