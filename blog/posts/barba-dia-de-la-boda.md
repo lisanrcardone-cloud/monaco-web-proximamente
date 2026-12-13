@@ -8,10 +8,10 @@ tipo: historia
 categoria: Consejos de barbero
 resumen: Cuándo recortar la barba antes de la boda, qué pedirle al barbero, cómo cuidarla en casa los días de antes y qué llevar encima el mismo día.
 autor: Equipo de Mónaco Barbershop
-estado: borrador
-aprobado_por:
-fecha_aprobacion:
-fecha_publicacion:
+estado: aprobado
+aprobado_por: usuario (chat 4-dic-2026, publicación programada)
+fecha_aprobacion: 2026-12-04
+fecha_publicacion: 2026-12-13
 ---
 
 Si vas a casarte, o vas de padrino o de invitado, la barba sale en todas las fotos. Para llegar con ella a punto hay que pensar en el calendario: cuándo vas al barbero, qué le pides y qué haces en casa hasta el día de la boda.
