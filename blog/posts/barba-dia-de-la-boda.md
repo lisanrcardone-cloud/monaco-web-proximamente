@@ -22,21 +22,21 @@ Lo primero es la fecha. Apúntala cuando reserves y díselo al barbero: con ella
 
 ### Semanas antes: decidir la forma
 
-[PEDIR A FELIPE: cuántas semanas antes de la boda recomienda la primera visita para decidir la forma de la barba]
+Para decidir la forma conviene ir al barbero con tiempo: un mes antes de la boda como mínimo, y varios meses antes si puedes. Si quieres llevarla más larga que ahora, ve antes todavía: una barba corta tarda de dos semanas a un mes en salir, y una larga, entre seis y ocho meses.
 
-[PEDIR A FELIPE: si recomienda una sola visita o varias antes de la boda, y cuántas]
+A partir de ahí, lo normal es volver una vez al mes hasta la boda. Con la barba corta, que pierde la forma antes, hay quien aconseja ir cada una o dos semanas. Como mínimo, conviene una visita de prueba y el recorte final.
 
 ### Días antes: el último recorte
 
-[PEDIR A FELIPE: cuántos días antes de la boda hace el último recorte y el perfilado, y por qué no el mismo día o el día antes]
+En esto las recomendaciones no coinciden: van desde el día antes hasta una semana antes. Dos o tres días antes es buen punto medio. La barba llega recién arreglada y, si la piel se irrita con el perfilado, le da tiempo a calmarse. El día antes, como mucho, un repaso del cuello.
 
 ## Qué pedirle al barbero
 
 Llega con la fecha de la boda.
 
-[PEDIR A FELIPE: qué le conviene contar al cliente en la cita (largo que quiere mantener, si quiere la barba más marcada o más natural para las fotos, si le sirve que traiga una foto de referencia, otros datos)]
+Cuéntale también el largo que quieres mantener, si la prefieres más marcada o más natural y si quieres que repase patillas, cejas, nariz y orejas. Si tienes una foto de cómo te gustaría verla, llévala: se explica mejor que con palabras.
 
-[PEDIR A FELIPE: si para una boda recomienda perfilar o afeitar, y en qué casos cada cosa]
+Si ya llevas barba, lo que toca es perfilarla. Un cambio grande cerca de la fecha no deja margen si luego no te convence. Si vas a ir afeitado, mejor afeitarte unos días antes de la boda, para que no te pillen los pelos encarnados.
 
 En Mónaco, el [arreglo de barba en Vigo](/arreglo-barba-vigo) incluye recorte, arreglo de la forma y perfilado. Si quieres llegar también con el pelo cortado, el corte de pelo + barba va en la misma cita.
 
@@ -49,23 +49,23 @@ Entre la última visita y la boda, la barba se cuida en casa. Estos son los prod
 - **Bálsamo de barba:** un poco en la palma y en la raíz de la barba. Deja que se absorba; tampoco se aclara. Lleva aceite de argán y de almendras amargas, y la deja suave.
 - **Sérum de barba:** con la barba limpia y seca, unas gotas en la raíz y un masaje en círculos. Ayuda a evitar la irritación de la piel de debajo.
 
-[PEDIR A FELIPE: cuál de estos usa él con los clientes y cuál recomienda para los días de antes de una boda]
+Para los días de antes, lo que se suele aconsejar es aceite o bálsamo de barba a diario, para que llegue suave e hidratada.
 
-[PEDIR A FELIPE: si recomienda no tocarse la barba en casa con la maquinilla entre la última visita y la boda]
+Una vez que el barbero te la ha dejado lista, mejor no tocarla en casa con la maquinilla. Hay guías que ven bien un retoque de última hora, pero si se te va la mano a pocos días de la boda, no da tiempo a arreglarlo.
 
 ## Qué llevar el día de la boda
 
-[PEDIR A FELIPE: qué recomienda llevar encima el día de la boda para la barba (peine, aceite, otra cosa) y qué hacer si se despeina durante el día]
+Con un peine pequeño y el aceite de barba en el bolsillo vas servido. Si a lo largo del día se despeina, pon unas gotas de aceite en las manos y vuelve a peinarla.
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto antes de la boda me recorto la barba?
 
-[PEDIR A FELIPE: la respuesta corta, en días]
+Dos o tres días antes. Llega recién arreglada y, si la piel se irrita, tiene tiempo de calmarse. El día antes, como mucho, repasa el cuello.
 
 ### ¿Me afeito o me dejo la barba para la boda?
 
-[PEDIR A FELIPE: qué le dice a quien duda entre afeitarse o dejarse la barba para la boda]
+Ve como te sientes cómodo y como te conoce la gente. Lo que se desaconseja es un cambio radical a última hora: si siempre has llevado barba, la boda no es el día de probar sin ella.
 
 ### ¿Puedo hacerme el corte de pelo y la barba en la misma cita?
 
