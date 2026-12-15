@@ -10,10 +10,10 @@ resumen: Spray de sal marina con el pelo húmedo, secas con difusor y los dedos,
 producto: pack-textura
 secundarios: spray-sal-marina, polvo-texturizante
 autor: Equipo de Mónaco Barbershop
-estado: borrador
-aprobado_por:
-fecha_aprobacion:
-fecha_publicacion:
+estado: aprobado
+aprobado_por: usuario (chat 4-dic-2026, publicación programada)
+fecha_aprobacion: 2026-12-04
+fecha_publicacion: 2026-12-15
 video_src: /assets/tienda/videos/spray-sal-marina-v9.mp4
 video_poster: /assets/tienda/videos/spray-sal-marina-v8-portada2.jpg
 video_titulo: Así se usa el spray de sal marina
