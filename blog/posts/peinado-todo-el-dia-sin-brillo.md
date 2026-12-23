@@ -10,10 +10,10 @@ resumen: Polvo texturizante en la raíz y después cera mate, lo que cabe en una
 producto: pack-peinado
 secundarios: cera-matte-hold, polvo-texturizante
 autor: Equipo de Mónaco Barbershop
-estado: borrador
-aprobado_por:
-fecha_aprobacion:
-fecha_publicacion:
+estado: aprobado
+aprobado_por: usuario (chat 4-dic-2026, publicación programada)
+fecha_aprobacion: 2026-12-04
+fecha_publicacion: 2026-12-23
 ---
 
 Para que el peinado aguante todo el día y quede mate, usa dos productos y en este orden: primero polvo texturizante en la raíz para dar volumen, y después cera de acabado mate para fijar. Los dos van con el pelo seco.
