@@ -70,7 +70,7 @@ export function postPage(post, productos, posts = []) {
   if (hasVideo) {
     graph.push({
       '@type': 'VideoObject', name: post.video_titulo, description: post.resumen, thumbnailUrl: abs(post.video_poster),
-      uploadDate: post.video_fecha, contentUrl: abs(post.video_src), duration: post.video_duracion,
+      uploadDate: `${post.video_fecha}T12:00:00Z`, contentUrl: abs(post.video_src), duration: post.video_duracion,
     });
   }
   if (post.tipo === 'producto' && post.faq.length) {
