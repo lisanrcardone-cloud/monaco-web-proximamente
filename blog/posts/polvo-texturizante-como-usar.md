@@ -40,6 +40,8 @@ Pasa sobre todo con el pelo fino. Pesa poco, se junta y cae.
 
 Para ese pelo está pensado el polvo. Según su ficha, es en el pelo fino, el que no tiene cuerpo, donde mejor funciona.
 
+Si además lo tienes liso, aquí tienes [cómo darle volumen y textura al pelo liso](/blog/volumen-pelo-liso-hombre) con el spray de sal y el polvo.
+
 ## Cómo se usa el polvo texturizante, paso a paso
 
 Son tres pasos y no hace falta nada más que el bote y las manos.

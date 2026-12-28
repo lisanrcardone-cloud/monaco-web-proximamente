@@ -31,7 +31,7 @@ Sin onda ni rizo que lo separe de la cabeza, el pelo liso cae recto. Si además 
 
 Para arreglarlo hacen falta dos cosas: algo que le dé forma mientras se seca y algo que levante la raíz cuando ya está seco. Son el spray de sal marina y el polvo texturizante, los dos productos del Pack Textura.
 
-## Cómo darle volumen al pelo liso: primero el spray, luego el polvo
+## Cómo darle volumen y textura al pelo liso: primero el spray, luego el polvo
 
 Son dos productos y cada uno tiene su momento. Uno va en húmedo y el otro en seco.
 
