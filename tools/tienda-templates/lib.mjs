@@ -167,7 +167,7 @@ export function footer(productos, hayBlog = BLOG) {
       </div>
     </div>
     <div class="foot-word"><img src="/assets/tienda/wordmark-verde.svg" alt="Mónaco Barbershop" width="1014" height="390"></div>
-    <div class="foot-legal"><span>&copy; 2026 Mónaco Barbershop</span><span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacy">Privacidad</a></span></div>
+    <div class="foot-legal"><span>&copy; 2027 Mónaco Barbershop</span><span><a href="/aviso-legal">Aviso legal</a> · <a href="/privacy">Privacidad</a></span></div>
   </div>
 </footer>`;
 }
